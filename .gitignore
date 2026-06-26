@@ -1,0 +1,14 @@
+# LaTeX build output
+build/
+
+# common LaTeX aux files (if any escape build/)
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.run.xml

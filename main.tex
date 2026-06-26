@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+
+% --- packages ---
+\usepackage[utf8]{inputenc}      % source file encoding
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}     % math
+\usepackage{graphicx}            % \includegraphics
+\usepackage{booktabs}            % nice tables
+\usepackage{hyperref}            % clickable links/refs
+\usepackage[numbers]{natbib}     % citations (numbered)
+
+\title{Your Paper Title}
+\author{Patrick Fu}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This is the abstract. State the problem, your approach, and the key result in
+3--5 sentences.
+\end{abstract}
+
+\section{Introduction}
+Welcome to your local LaTeX setup. This document compiles with \texttt{pdflatex}
+via \texttt{latexmk}. Press \textbf{Ctrl+Alt+B} in VS Code to build, and
+\textbf{Ctrl+Alt+V} to view the PDF.
+
+A citation looks like this~\citep{knuth1984}. Cross-references work too: see
+Section~\ref{sec:method}.
+
+\section{Method}
+\label{sec:method}
+An equation:
+\begin{equation}
+  E = mc^2 .
+\end{equation}
+
+\section{Results}
+A table:
+\begin{table}[ht]
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    Model & Accuracy & Latency \\
+    \midrule
+    Baseline & 0.81 & 12\,ms \\
+    Ours     & 0.92 & 15\,ms \\
+    \bottomrule
+  \end{tabular}
+  \caption{Example results table.}
+  \label{tab:results}
+\end{table}
+
+\section{Conclusion}
+Summarize contributions and future work.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

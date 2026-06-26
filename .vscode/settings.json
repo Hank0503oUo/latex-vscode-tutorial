@@ -1,0 +1,32 @@
+{
+  // Build with latexmk (handles pdflatex + bibtex passes automatically)
+  "latex-workshop.latex.recipe.default": "latexmk",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "latexmk",
+      "tools": ["latexmk"]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk",
+      "command": "latexmk",
+      "args": [
+        "-pdf",
+        "-interaction=nonstopmode",
+        "-synctex=1",
+        "-outdir=build",
+        "%DOC%"
+      ]
+    }
+  ],
+  // Auto-build on save
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  // Where the compiled PDF lives (matches -outdir=build)
+  "latex-workshop.latex.outDir": "build",
+  // Use the built-in tab viewer
+  "latex-workshop.view.pdf.viewer": "tab",
+  // Keep the source folder clean
+  "latex-workshop.latex.autoClean.run": "onBuilt",
+  "latex-workshop.latex.clean.subfolder.enabled": true
+}
